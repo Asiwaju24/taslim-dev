@@ -1,26 +1,30 @@
 # Taslim Olaniyan — Personal Portfolio
 
-A lightweight, responsive portfolio for **Taslim Olaniyan**, software engineer and technical founder.
+A responsive professional portfolio presenting Taslim's product engineering work, company collaborations, public projects and technical capabilities.
 
-## Design
+## Positioning
 
-- Editorial, minimal visual direction with a warm neutral palette and restrained olive accent.
-- Responsive layout with accessible mobile navigation.
-- Subtle scroll reveals with reduced-motion support.
-- Semantic HTML, plain CSS and vanilla JavaScript; no build step or framework dependency.
+Software Engineer · Product Builder · Founder
 
-## Sections
+The portfolio distinguishes five professional relationships:
+- **ZIVAS** — Founder & Technical Lead
+- **Techvoto** — Co-founder
+- **Skillployment** — Solo Developer
+- **iPace Concept** — Former Intern; called back when development support is needed
+- **AR Auto** — Development guidance and technical direction
 
-- Introduction and engineering approach
-- About and technical toolkit
-- Six selected projects
-- Experience and education
-- Contact and social links
+## Selected public work
 
-## Featured work
+ZIVAS (public product website), Techvoto, Skillployment, Shopytics, FastTrack Logistics and WitzLMS. Public GitHub repositories only; private source repositories are not linked.
 
-The portfolio links to public repositories only. ZIVAS is presented through its public product website; its source repositories are not linked.
+## Design and implementation
+
+- Dark, restrained professional visual system with a high-contrast lime accent.
+- Responsive navigation and layouts.
+- Case-study-style project cards and clearly differentiated experience roles.
+- Lightweight HTML, CSS and vanilla JavaScript; no build step.
+- Accessible reduced-motion handling and semantic page structure.
 
 ## Local preview
 
-Open `index.html` in a browser. No build process is required.
+Open `index.html` in a browser.
