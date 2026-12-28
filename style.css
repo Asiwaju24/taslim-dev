@@ -103,15 +103,32 @@ a{color:inherit;text-decoration:none}button{font:inherit}.shell{width:min(var(--
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}.reveal{opacity:1;transform:none}}
 
 
-/* Typographic founder profile panel — intentionally no hero portrait. */
-.hero-panel{transform:rotate(0);padding:24px 25px 20px;min-height:390px}
-.hero-panel:hover{transform:translateY(-5px)}
-.hero-panel .monogram{font:700 clamp(7rem,12vw,10rem)\/.85 var(--display);letter-spacing:-.14em;margin:72px 0 45px;position:relative;color:var(--ink)}
-.hero-panel .monogram span{color:var(--accent)}
-.hero-panel .panel-statement{margin:0 0 27px;font-size:1.3rem}
+
+/* Interactive portrait card: flips to reveal direct social links. */
+.hero-panel{transform:none;padding:18px;min-height:0}
+.hero-panel:hover{transform:translateY(-4px)}
+.portrait-flip{height:270px;perspective:1100px;outline:none}
+.portrait-flip-inner{height:100%;width:100%;position:relative;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.2,.75,.25,1)}
+.portrait-flip:hover .portrait-flip-inner,.portrait-flip:focus .portrait-flip-inner,.portrait-flip:focus-within .portrait-flip-inner{transform:rotateY(180deg)}
+.portrait-face{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1px solid rgba(215,255,104,.24)}
+.portrait-front{background:#172219}
+.portrait-front:after{content:"";position:absolute;inset:38% 0 0;background:linear-gradient(transparent,rgba(7,12,8,.82));pointer-events:none}
+.portrait-front img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 28%;filter:saturate(.84) contrast(1.04)}
+.portrait-index{position:absolute;top:13px;left:14px;z-index:1;font:500 .55rem var(--mono);letter-spacing:.1em;color:#eff4e8;background:rgba(8,14,9,.58);padding:7px 9px}
+.portrait-mark{position:absolute;right:15px;bottom:24px;z-index:2;font:700 2.2rem/.9 var(--display);letter-spacing:-.12em;color:#f5f7ef}
+.portrait-mark span{color:var(--accent)}
+.portrait-hint{position:absolute;left:14px;bottom:16px;z-index:2;font:500 .52rem var(--mono);letter-spacing:.1em;color:#dce8d6}
+.portrait-back{transform:rotateY(180deg);padding:23px 22px;background:radial-gradient(circle at 100% 0,rgba(215,255,104,.13),transparent 48%),linear-gradient(145deg,#1b2b1d,#0c130e);display:flex;flex-direction:column}
+.back-kicker{font:500 .55rem var(--mono);letter-spacing:.14em;color:var(--accent)}
+.portrait-back h3{font:700 2rem/1.1 var(--display);letter-spacing:-.07em;margin:18px 0 7px}
+.portrait-back>p{font-size:.73rem;line-height:1.6;color:#aab8aa;margin:0 0 17px}
+.portrait-socials{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.portrait-socials a{display:flex;justify-content:space-between;align-items:center;padding:10px 11px;border:1px solid rgba(215,255,104,.2);background:rgba(255,255,255,.025);font:500 .64rem var(--mono);color:#eff4e8;transition:background .2s,border-color .2s}
+.portrait-socials a:hover,.portrait-socials a:focus{background:rgba(215,255,104,.1);border-color:var(--accent)}
+.portrait-socials b{color:var(--accent)}
+.back-signature{margin-top:auto;padding-top:14px;font:500 .48rem var(--mono);letter-spacing:.08em;color:#849384}
+.hero-panel .panel-statement{margin:19px 0;font-size:1.18rem}
 .credibility-inner{grid-template-columns:repeat(4,1fr)}
 .credibility-inner>p{display:none}
-.credibility-inner>div{gap:5px}
-.credibility-inner strong{font-size:.62rem;letter-spacing:.08em}
-.credibility-inner span{font-size:.68rem;line-height:1.4}
-@media(max-width:700px){.hero-panel{margin:48px 4px 0;padding:18px 17px;min-height:320px}.hero-panel .monogram{font-size:7rem;margin:48px 0 35px}.credibility-inner{grid-template-columns:1fr 1fr;gap:20px}}
+@media(max-width:700px){.hero-panel{margin:48px 4px 0;padding:14px}.portrait-flip{height:285px}.portrait-back{padding:20px 17px}.credibility-inner{grid-template-columns:1fr 1fr;gap:20px}}
+@media(prefers-reduced-motion:reduce){.portrait-flip-inner{transition:none}}
