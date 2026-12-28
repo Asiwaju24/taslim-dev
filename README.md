@@ -4,7 +4,7 @@ A responsive professional portfolio presenting Taslim's product engineering work
 
 ## Positioning
 
-Software Engineer · Product Builder · Founder
+Senior Software Engineer · Founder · Co-founder
 
 The portfolio distinguishes five professional relationships:
 - **ZIVAS** — Founder & Technical Lead
@@ -19,9 +19,9 @@ ZIVAS (public product website), Techvoto, Skillployment, Shopytics, FastTrack Lo
 
 ## Design and implementation
 
-- Dark, restrained professional visual system with a high-contrast lime accent.
+- Dark, restrained futuristic visual system with a high-contrast lime accent and a portrait-led hero.
 - Responsive navigation and layouts.
-- Case-study-style project cards and clearly differentiated experience roles.
+- Case-study-style project cards, founder-led positioning and clearly differentiated experience roles.
 - Lightweight HTML, CSS and vanilla JavaScript; no build step.
 - Accessible reduced-motion handling and semantic page structure.
 
