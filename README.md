@@ -19,9 +19,9 @@ ZIVAS (public product website), Techvoto, Skillployment, Shopytics, FastTrack Lo
 
 ## Design and implementation
 
-- Dark, restrained futuristic visual system with a high-contrast lime accent and a typographic hero panel (no portrait in the hero).
+- Dark, restrained futuristic visual system with a high-contrast lime accent and an interactive portrait card that flips to reveal social links.
 - Responsive navigation and layouts.
-- Case-study-style project cards, founder-led positioning and clearly differentiated experience roles.
+- Case-study-style project cards, founder-led positioning, system architecture and AI-enabled engineering capabilities, and clearly differentiated experience roles.
 - Lightweight HTML, CSS and vanilla JavaScript; no build step.
 - Accessible reduced-motion handling and semantic page structure.
 
